@@ -1,0 +1,9 @@
+server:
+  port: 9095
+
+jwt:
+  secret: VGhpcyBpcyBhIHZlcnkgc2VjdXJlIGFuZCB2YWxpZCBCYXNlNjQga2V5Lg==
+
+spring:
+  main:
+    web-application-type: reactive
